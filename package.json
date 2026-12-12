@@ -54,16 +54,16 @@
     "better-result": "^3.0.1"
   },
   "devDependencies": {
-    "@cloudflare/vitest-pool-workers": "^0.22.0",
-    "@cloudflare/workers-types": "^5.20260828.1",
-    "@types/node": "^26.4.0",
-    "@vitest/coverage-v8": "^4.1.11",
-    "deno": "^2.9.6",
+    "@cloudflare/vitest-pool-workers": "^0.23.0",
+    "@cloudflare/workers-types": "^5.20261210.1",
+    "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "^4.1.12",
+    "deno": "^2.9.9",
     "openapi-typescript": "^7.13.0",
-    "publint": "^0.3.24",
+    "publint": "^0.3.25",
     "typescript": "^5.9.3",
-    "vitest": "^4.1.11",
-    "wrangler": "^4.127.1",
-    "yaml": "^2.9.0"
+    "vitest": "^4.1.12",
+    "wrangler": "^4.173.1",
+    "yaml": "^2.9.1"
   }
 }
